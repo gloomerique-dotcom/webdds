@@ -1,0 +1,7 @@
+{
+  "appId": "com.duodecim.scripta",
+  "appName": "Duodecim Scripta",
+  "webDir": "www",
+  "backgroundColor": "#2A2320",
+  "server": { "androidScheme": "https" }
+}
